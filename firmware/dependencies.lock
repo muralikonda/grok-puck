@@ -1,4 +1,18 @@
 dependencies:
+  78/esp_lcd_touch_cst92xx:
+    component_hash: 0f15c208ad1af61dd87e732898efb8bdddd777119cfdb7fd8e363d5be14eda30
+    dependencies:
+    - name: espressif/esp_lcd_touch
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^1
+    - name: idf
+      require: private
+      version: '>=5.1'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 0.1.0
   espressif/cjson:
     component_hash: e788323270d90738662d66fffa910bfe1fba019bba087f01557e70c40485b469
     dependencies:
@@ -197,6 +211,7 @@ dependencies:
       type: service
     version: 9.6.0~1
 direct_dependencies:
+- 78/esp_lcd_touch_cst92xx
 - espressif/cjson
 - espressif/esp_codec_dev
 - espressif/esp_io_expander_tca9554
@@ -209,6 +224,6 @@ direct_dependencies:
 - espressif/esp_websocket_client
 - idf
 - lvgl/lvgl
-manifest_hash: a8cbee254e935c5949aba04cddf2b7366fd74459b3bcb499ddac07d998473b8d
+manifest_hash: 40a05e7701eef6e62a7229ec2b37db57a16f61c71cf5b88650f12a944933fc8b
 target: esp32s3
 version: 3.0.0

@@ -8,6 +8,7 @@ speaker, Wi-Fi setup from a phone, and the link to the bridge. Design and behavi
 |---|---|---|
 | Waveshare **ESP32-S3-Touch-LCD-1.46** | `waveshare-lcd-1.46` | round 412×412 LCD; the first board. Its parts and printed case: [hardware/waveshare-lcd-1.46/](../hardware/waveshare-lcd-1.46/) |
 | Waveshare **ESP32-S3-Touch-AMOLED-1.8** (V1 and V2) | `waveshare-amoled-1.8` | 368×448 AMOLED in its own case. Its parts: [hardware/waveshare-amoled-1.8/](../hardware/waveshare-amoled-1.8/) |
+| Waveshare **ESP32-S3-Touch-AMOLED-1.75C** | `waveshare-amoled-1.75c` | round 466×466 AMOLED watch-style board with AXP2101 PMU (battery support). Its parts: [hardware/waveshare-amoled-1.75c/](../hardware/waveshare-amoled-1.75c/) |
 
 Each board has its own firmware build, from the same code: what differs sits in its folder in
 [boards/](boards/). Its hardware (parts, prints, photos) sits in the folder of the same name in
@@ -144,6 +145,10 @@ The boards:
   touch chip that answers (FT3168 on V1, CST820 on V2, told apart at start-up), TCA9554 I/O expander;
   the ES8311 codec on one I2S port at 24 kHz both ways, with the microphone resampled to 16 kHz. Its
   AXP2101 power manager is left at its power-on settings.
+- `boards/waveshare-amoled-1.75c/`: round 466×466 CO5300 AMOLED (QSPI; brightness is a display command),
+  CST9217 touch, ES8311 codec with ES7210 mic ADC on one I2S port at 24 kHz both ways, with the
+  microphone resampled to 16 kHz. Its AXP2101 power manager provides battery percentage, voltage and
+  charging state. This board has BOARD_HAS_BATTERY=1, enabling the battery API in board.h.
 
 Adding a board: a folder in `boards/` with these three files (and `sdkconfig.defaults` if it needs
 settings of its own), its components in `main/idf_component.yml`, its rows in `NOTICES.md`, and the

@@ -20,3 +20,22 @@ void board_set_backlight(int percent);
 
 // True while the side BOOT button is held.
 bool board_boot_pressed(void);
+
+// Battery support, optional: boards with BOARD_HAS_BATTERY=1 (such as the AMOLED-1.75C with its
+// AXP2101 PMU) provide battery percentage, voltage and charging state. Boards without a PMU leave
+// BOARD_HAS_BATTERY undefined or 0, and these functions are stubbed out as "no battery".
+#if defined(BOARD_HAS_BATTERY) && BOARD_HAS_BATTERY
+// Battery percentage (0..100), or -1 if no battery is connected.
+int board_battery_percent(void);
+// Battery voltage in millivolts, or 0 if no battery is connected.
+int board_battery_voltage_mv(void);
+// True if the battery is currently charging.
+bool board_battery_charging(void);
+// True if a battery is connected.
+bool board_battery_present(void);
+#else
+static inline int board_battery_percent(void) { return -1; }
+static inline int board_battery_voltage_mv(void) { return 0; }
+static inline bool board_battery_charging(void) { return false; }
+static inline bool board_battery_present(void) { return false; }
+#endif
