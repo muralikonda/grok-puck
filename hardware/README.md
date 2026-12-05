@@ -9,6 +9,7 @@ and its own Install button on the [installer page](https://e-roy.github.io/grok-
 |---|---|---|
 | <img src="waveshare-lcd-1.46/images/photo-small.jpg" width="120" alt="The round LCD-1.46 in its black printed case and desk stand"><br>Waveshare **ESP32-S3-Touch-LCD-1.46** (cover-glass version): round, 1.46" 412×412 | yes: a case, two button plungers and a desk stand | [waveshare-lcd-1.46/](waveshare-lcd-1.46/) |
 | <img src="waveshare-amoled-1.8/images/photo-small.jpg" width="120" alt="The rectangular AMOLED-1.8 in its own black case"><br>Waveshare **ESP32-S3-Touch-AMOLED-1.8**: rectangular, 1.8" 368×448 AMOLED | no: it comes in its own case | [waveshare-amoled-1.8/](waveshare-amoled-1.8/) |
+| Waveshare **ESP32-S3-Touch-AMOLED-1.75C**: round, 1.75" 466×466 AMOLED watch-style with battery support | no: standalone board | [waveshare-amoled-1.75c/](waveshare-amoled-1.75c/) |
 
 ## Printing
 

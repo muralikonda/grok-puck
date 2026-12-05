@@ -66,6 +66,7 @@ export const amazonLink = (asin) => {
 export const BOARDS = [
   { id: 'waveshare-lcd-1.46', model: 'ESP32-S3-Touch-LCD-1.46' },
   { id: 'waveshare-amoled-1.8', model: 'ESP32-S3-Touch-AMOLED-1.8' },
+  { id: 'waveshare-amoled-1.75c', model: 'ESP32-S3-Touch-AMOLED-1.75C' },
 ];
 
 // ESP image header chip IDs (ESP-IDF's esp_app_format.h) for the chips ESP Web Tools can flash.

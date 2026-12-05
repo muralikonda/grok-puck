@@ -60,7 +60,8 @@ version of each component in `dependencies.lock`.
 | `espressif/esp_lcd_co5300` | 2.2.0 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | AMOLED-1.8 |
 | `espressif/esp_lcd_touch_ft5x06` | 1.1.1 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | AMOLED-1.8 |
 | `espressif/esp_lcd_touch_cst816s` | 1.1.2 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | AMOLED-1.8 |
-| `espressif/esp_codec_dev` (its ES8311 driver) | 1.6.2 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | AMOLED-1.8 |
+| `espressif/esp_codec_dev` (its ES8311 driver) | 1.6.2 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | AMOLED-1.8, AMOLED-1.75C |
+| `78/esp_lcd_touch_cst92xx` | 0.1.0 | MIT | Author | AMOLED-1.75C |
 | `espressif/esp_lcd_touch` | 1.2.1 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | both |
 | `espressif/esp_io_expander_tca9554` | 2.0.3 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | both |
 | `espressif/esp_io_expander` | 1.2.1 | Apache-2.0 | Espressif Systems (Shanghai) CO LTD | both |
